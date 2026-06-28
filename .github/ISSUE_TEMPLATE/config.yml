@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Discussions (Q&A and ideas)
+    url: https://github.com/resuaico/resuai/discussions
+    about: Ask questions and discuss ideas with the team and community.
+  - name: 📧 Email support (account & billing)
+    url: mailto:support@resuai.co
+    about: For account, billing, or anything private — please don't post it publicly.
+  - name: 🌐 resuai.co
+    url: https://resuai.co
+    about: Visit the product.

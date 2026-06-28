@@ -1,0 +1,22 @@
+name: ❓ Question / Help
+description: Ask a question about using resuai.co
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have a question about how something works? Ask away.
+
+        For **account, billing, or private matters**, email **support@resuai.co** instead of posting here.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Related page (optional)
+      placeholder: https://resuai.co/pricing
